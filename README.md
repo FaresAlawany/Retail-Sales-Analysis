@@ -18,14 +18,15 @@ This project provides a comprehensive analysis of retail business performance ac
 
 The dashboard consists of five interconnected analytical pages, allowing users to explore business performance through interactive filters and visualizations.
 
-Dashboard Pages
+## Dashboard Pages
 
-1. Executive Overview
+The dashboard consists of five interconnected analytical pages:
+
+### 1. Executive Overview
 
 Provides a high-level overview of overall business performance.
 
-Key metrics:
-
+**Key Metrics:**
 - Total Sales
 - Total Profit
 - Total Orders
@@ -34,21 +35,19 @@ Key metrics:
 - Average Order Value
 - Unique Customers
 
-Additional analysis:
-
+**Additional Analysis:**
 - Sales and Profit Trends
 - Sales by Region and City
 - Sales by Category
 - Sales Channel Performance
 
-"Executive Overview" (Screenshots/01_Executive_Overview.png)
+![Executive Overview](Screenshots/01_Executive_Overview.png)
 
-2. Customer Analysis
+### 2. Customer Analysis
 
 Focuses on understanding customer behavior, segmentation, and value.
 
-Key analysis:
-
+**Key Analysis:**
 - Sales by Customer Segment
 - Customers by Loyalty Tier
 - Customer Lifetime Value (LTV) Distribution
@@ -56,14 +55,13 @@ Key analysis:
 - Average Sales per Customer
 - Repeat vs One-Time Customers
 
-"Customer Analysis" (Screenshots/02_Customer_Analysis.png)
+![Customer Analysis](Screenshots/02_Customer_Analysis.png)
 
-3. Store & Channel Performance
+### 3. Store & Channel Performance
 
 Evaluates store performance and the effectiveness of different sales channels.
 
-Key analysis:
-
+**Key Analysis:**
 - Sales by Store
 - Profit by Store
 - Store Type Performance
@@ -71,28 +69,26 @@ Key analysis:
 - B2B vs B2C Performance
 - Employee Performance
 
-"Store & Channel Performance" (Screenshots/03_Store_Channel_Performance.png)
+![Store & Channel Performance](Screenshots/03_Store_Channel_Performance.png)
 
-4. Discount & Profitability
+### 4. Discount & Profitability
 
 Investigates the relationship between discounts, costs, sales, and profitability.
 
-Key analysis:
-
+**Key Analysis:**
 - Discount Percentage vs Profit
 - Discount Percentage vs Net Sales
 - Profit Margin by Category
 - Cost of Goods Sold (COGS) vs Sales
 - Impact of Discounts on Profitability
 
-"Discount & Profitability" (Screenshots/04_Discount_Profitability.png)
+![Discount & Profitability](Screenshots/04_Discount_Profitability.png)
 
-5. Product Performance
+### 5. Product Performance
 
 Analyzes product-level performance to identify the most and least profitable products.
 
-Key analysis:
-
+**Key Analysis:**
 - Top Products by Sales
 - Top Products by Profit
 - Bottom Performing Products
@@ -101,7 +97,7 @@ Key analysis:
 - Brand Performance
 - Quantity vs Profit
 
-"Product Performance" (Screenshots/05_Product_Performance.png)
+![Product Performance](Screenshots/05_Product_Performance.png)
 
 ---
 
