@@ -1,14 +1,14 @@
-Retail Sales Analysis | Business Intelligence Dashboard
+# Retail Sales Analysis | Business Intelligence Dashboard
 
 An interactive Power BI project focused on analyzing retail sales performance, customer behavior, store operations, product performance, and profitability.
 
-The project transforms retail sales data into actionable business insights through an interactive, multi-page dashboard designed to support data-driven decision-making.
+The project transforms raw retail data into actionable business insights through an interactive, multi-page dashboard designed to support data-driven decision-making.
 
 ---
 
-Project Overview
+## Project Overview
 
-This project provides a comprehensive analysis of retail business performance across multiple dimensions, including:
+This project provides a comprehensive analysis of retail business performance across multiple dimensions:
 
 - Sales and Profitability Analysis
 - Customer Segmentation and Behavior
@@ -18,9 +18,9 @@ This project provides a comprehensive analysis of retail business performance ac
 
 The dashboard consists of five interconnected analytical pages, allowing users to explore business performance through interactive filters and visualizations.
 
-## Dashboard Pages
+---
 
-The dashboard consists of five interconnected analytical pages:
+## Dashboard Pages
 
 ### 1. Executive Overview
 
@@ -101,41 +101,61 @@ Analyzes product-level performance to identify the most and least profitable pro
 
 ---
 
-Key Business Metrics
+## Key Business Metrics
 
 The dashboard highlights the following overall performance indicators:
 
-KPI| Value
-Total Sales| 128.66M
-Total Profit| 27.09M
-Total Orders| 72K
-Total Quantity Sold| 142K
-Profit Margin| 21%
-Average Order Value| 1.79K
-Unique Customers| 12K
+| KPI | Value |
+|---|---:|
+| Total Sales | 128.66M |
+| Total Profit | 27.09M |
+| Total Orders | 72K |
+| Total Quantity Sold | 142K |
+| Profit Margin | 21% |
+| Average Order Value | 1.79K |
+| Unique Customers | 12K |
 
-Values are based on the dashboard overview.
-
----
-
-Tools & Technologies
-
-- Microsoft Power BI – Dashboard development and data visualization.
-- Power Query – Data preparation and transformation.
-- DAX – Measures and business calculations.
-- Microsoft Excel – Data storage and preparation.
+*Values are based on the dashboard overview.*
 
 ---
 
-Repository Structure
+## Data Preparation
 
+The project includes separate folders for raw and cleaned data.
+
+Data preparation involved working with the source data and organizing it for analysis and reporting.
+
+Key preparation activities include:
+- Reviewing the raw dataset.
+- Inspecting data quality and consistency.
+- Preparing and transforming data using Power Query.
+- Organizing cleaned data for reporting and analysis.
+
+---
+
+## Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| Microsoft Power BI | Dashboard development and data visualization |
+| Power Query | Data preparation and transformation |
+| DAX | Measures and business calculations |
+| Microsoft Excel | Data storage and preparation |
+
+---
+
+## Repository Structure
+
+```text
 Retail-Sales-Analysis/
+│
+├── Clean Data/
 │
 ├── Dashboard/
 │   └── Retail_Sales_Analysis.pbix
 │
-├── Data/
-│   └── Cleaned_Retail_Data.xlsx
+├── Raw Data/
+│   └── Messy_Retail_Data_500k.csv
 │
 ├── Screenshots/
 │   ├── 01_Executive_Overview.png
@@ -144,27 +164,28 @@ Retail-Sales-Analysis/
 │   ├── 04_Discount_Profitability.png
 │   └── 05_Product_Performance.png
 │
-├── README.md
-└── LICENSE
+├── .gitattributes
+└── README.md
+```
 
 ---
 
-Project Objective
+## Project Objective
 
 The main objective of this project is to demonstrate how business intelligence tools can be used to analyze retail operations, identify performance trends, understand customer behavior, and evaluate profitability.
 
-It also demonstrates practical skills in data analysis, data modeling, KPI development, and interactive dashboard design.
+It also demonstrates practical skills in data preparation, data modeling, KPI development, and interactive dashboard design.
 
 ---
 
-Author
+## Author
 
-Fares Mohamed
+**Fares Mohamed**
 
 Aspiring Data Engineer | Data Analytics & Business Intelligence
 
-- GitHub: "@FaresAlawany" (https://github.com/FaresAlawany)
-- LinkedIn: "Fares Mohamed" (https://linkedin.com/in/faresalawany/)
+- GitHub: [@FaresAlawany](https://github.com/FaresAlawany)
+- LinkedIn: [Fares Mohamed](https://linkedin.com/in/faresalawany/)
 
 ---
 
