@@ -182,7 +182,7 @@ It also demonstrates practical skills in data preparation, data modeling, KPI de
 
 **Fares Mohamed**
 
-Aspiring Data Engineer | Data Analytics & Business Intelligence
+Aspiring Data Analytics & Business Intelligence
 
 - GitHub: [@FaresAlawany](https://github.com/FaresAlawany)
 - LinkedIn: [Fares Mohamed](https://linkedin.com/in/faresalawany/)
